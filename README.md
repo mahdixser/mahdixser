@@ -3,7 +3,7 @@
 ### `Developer` • `Software Engineer` • `Cybersecurity Enthusiast`
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=MAHDIXSER&fontColor=ffffff&fontSize=65&fontAlignY=45&animation=fadeIn&desc=Building%20Ideas%20Into%20Reality&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=MAHDIXSER&fontColor=ffffff&fontSize=65&fontAlignY=45&animation=fadeIn&desc=Owner%20OF%20StarX%20Team&descAlignY=65&descSize=18" width="100%" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 - ⚡ Building tools, libraries, and software projects.
 - 🌐 Exploring different programming languages and technologies.
 - 🛠️ Focused on writing clean, efficient, and optimized code.
-- 👥 Collaborating with the **SX Team**.
+- 👥 Owner OF **SX Team**.
 
 ---
 
