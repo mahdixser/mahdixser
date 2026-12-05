@@ -231,15 +231,6 @@ Explore all my repositories and discover more projects, experiments and tools.
   <img src="https://streak-stats.demolab.com/?user=mahdixser&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
----
-
-## 🏆 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/mahdixser?tab=overview">
-    View my GitHub contribution activity
-  </a>
-</p>
 
 ---
 
