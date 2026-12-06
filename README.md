@@ -104,9 +104,6 @@ My interests span software engineering, cybersecurity research, networking, embe
 
 ### ⚡ SXCMC
 
-<a href="https://github.com/mahdixser/SXCMC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SXCMC&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SXCMC?style=flat-square&color=38bdf8&label=Stars" />
@@ -120,9 +117,7 @@ My interests span software engineering, cybersecurity research, networking, embe
 
 ### 🔨 SXBans
 
-<a href="https://github.com/mahdixser/SXBans">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SXBans&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
+
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SXBans?style=flat-square&color=38bdf8&label=Stars" />
@@ -139,9 +134,6 @@ My interests span software engineering, cybersecurity research, networking, embe
 
 ### 🛡️ MS AntiDrop
 
-<a href="https://github.com/mahdixser/MSAntiDrop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=MSAntiDrop&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/MSAntiDrop?style=flat-square&color=38bdf8&label=Stars" />
@@ -183,9 +175,7 @@ Explore all my Minecraft plugin repositories.
 
 ### 🔐 SX-ARDU-CYBER
 
-<a href="https://github.com/mahdixser/SX-ARDU-CYBER">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-ARDU-CYBER&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
+
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SX-ARDU-CYBER?style=flat-square&color=38bdf8&label=Stars" />
@@ -199,9 +189,6 @@ Explore all my Minecraft plugin repositories.
 
 ### 🪟 SX Glassmorphism
 
-<a href="https://github.com/mahdixser/sx-glassmorphism">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=sx-glassmorphism&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/sx-glassmorphism?style=flat-square&color=38bdf8&label=Stars" />
@@ -218,9 +205,6 @@ Explore all my Minecraft plugin repositories.
 
 ### 🌐 SX-DDoS-Panel
 
-<a href="https://github.com/mahdixser/SX-DDoS-Panel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-DDoS-Panel&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SX-DDoS-Panel?style=flat-square&color=38bdf8&label=Stars" />
@@ -234,9 +218,6 @@ Explore all my Minecraft plugin repositories.
 
 ### ⚙️ SX SMS B0MB3R
 
-<a href="https://github.com/mahdixser/SX-SMS-B0MB3R">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-SMS-B0MB3R&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=38bdf8&label=Stars" />
@@ -253,9 +234,6 @@ Explore all my Minecraft plugin repositories.
 
 ### 🧪 SX-C2
 
-<a href="https://github.com/mahdixser/SX-C2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-C2&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
-</a>
 
 <p>
   <img src="https://img.shields.io/github/stars/mahdixser/SX-C2?style=flat-square&color=38bdf8&label=Stars" />
