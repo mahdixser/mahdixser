@@ -1,98 +1,135 @@
-# 👋 Hey, I'm Mahdi!
-
-### `Developer` • `Software Engineer` • `Cybersecurity Enthusiast`
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=XSERGOD&fontColor=ffffff&fontSize=65&fontAlignY=45&animation=fadeIn&desc=Owner%20of%20SX%20Team&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,35:172554,70:1d4ed8,100:06b6d4&text=XSERGOD&fontColor=ffffff" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahdixser"><img src="https://img.shields.io/badge/GitHub-mahdixser-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://discord.gg/7xFkMg6apF"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer;Founder+%26+Owner+of+SX+TEAM;Cybersecurity+Enthusiast;Building+Tools+%26+Creative+Projects" />
 </p>
 
----
-
-## 🚀 About Me
-
-- 💻 Passionate about software development and technology.
-- 🔐 Interested in cybersecurity and network security.
-- ⚡ Building tools, libraries, and software projects.
-- 🌐 Exploring different programming languages.
-- 🛠️ Focused on clean, efficient, optimized code.
-- 👑 Owner of **SX Team**.
-
----
-
-## 💻 Languages & Technologies
+<p align="center">
+  <a href="https://github.com/mahdixser">
+    <img src="https://img.shields.io/badge/GitHub-XSERGOD-0f172a?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://discord.gg/7xFkMg6apF">
+    <img src="https://img.shields.io/badge/Discord-SX%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,php,rust,c,cpp,go,mysql,bash&theme=dark&perline=6" />
+  <img src="https://img.shields.io/badge/FOUNDER-SX%20TEAM-06b6d4?style=flat-square" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-2563eb?style=flat-square" />
+  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-0f172a?style=flat-square" />
 </p>
 
 ---
 
-## 🔐 Cybersecurity & Development Tools
+## ◈ ABOUT ME
+
+```yaml
+name: Mahdi
+alias: XSERGOD
+role: Developer & Software Engineer
+team: SX TEAM
+position: Founder / Owner
+
+interests:
+  - Software Development
+  - Cybersecurity
+  - Network Technologies
+  - Embedded Systems
+  - Minecraft Plugin Development
+  - Open Source Projects
+
+philosophy: "Build. Learn. Improve. Repeat."
+```
+
+I'm a developer passionate about building software, exploring technology, and creating useful tools.
+
+My interests span software engineering, cybersecurity research, networking, embedded development, Minecraft plugin development, and experimenting with different programming languages.
+
+**My mission:** Turn creative ideas into real-world projects.
+
+---
+
+## ◈ TECH STACK
+
+### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,git,github,docker,vscode&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,java,rust,go,c,cpp,js,php,html,css,bash,mysql&theme=dark&perline=6" />
 </p>
+
+### Development Environment
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,git,github,docker,vscode,arduino,raspberrypi&theme=dark&perline=6" />
+</p>
+
+### Technologies & Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Sherlock-181717?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+
+
+
+# ◈ PROJECT SHOWCASE
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DYNAMIC-GITHUB%20DATA-06b6d4?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/AUTO-UPDATED-2563eb?style=for-the-badge" />
+</p>
+
+---
+
+# 🎮 MINECRAFT PLUGINS
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MINECRAFT-PLUGIN%20DEVELOPMENT-22c55e?style=for-the-badge&logo=minecraft&logoColor=white" />
+</p>
+
+<p align="center">
+  Minecraft plugins and server-side development projects.
+</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⭐ SXCMC
-
-All-in-one Minecraft server essentials plugin featuring 180 commands, economy, moderation, homes, warps, kits and more.
-
-**Tech:** Java
+### ⚡ SXCMC
 
 <a href="https://github.com/mahdixser/SXCMC">
-<img src="https://img.shields.io/github/stars/mahdixser/SXCMC?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/SXCMC">
-<img src="https://img.shields.io/github/forks/mahdixser/SXCMC?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/SXCMC">
-<img src="https://img.shields.io/github/last-commit/mahdixser/SXCMC?style=flat-square&label=Updated" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SXCMC&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/SXCMC)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SXCMC?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SXCMC?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SXCMC?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SXCMC?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🪟 sx-glassmorphism
+### 🔨 SXBans
 
-A modern, lightweight and powerful library for creating beautiful glassmorphism UI effects on the web.
-
-**Tech:** HTML, CSS, JavaScript
-
-<a href="https://github.com/mahdixser/sx-glassmorphism">
-<img src="https://img.shields.io/github/stars/mahdixser/sx-glassmorphism?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/sx-glassmorphism">
-<img src="https://img.shields.io/github/forks/mahdixser/sx-glassmorphism?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/sx-glassmorphism">
-<img src="https://img.shields.io/github/last-commit/mahdixser/sx-glassmorphism?style=flat-square&label=Updated" />
+<a href="https://github.com/mahdixser/SXBans">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SXBans&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/sx-glassmorphism)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SXBans?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SXBans?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SXBans?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SXBans?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 </tr>
@@ -100,44 +137,78 @@ A modern, lightweight and powerful library for creating beautiful glassmorphism 
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ MSAntiDrop
-
-A Minecraft Spigot/Paper plugin that prevents players from dropping specific items in configured worlds.
-
-**Tech:** Java
+### 🛡️ MS AntiDrop
 
 <a href="https://github.com/mahdixser/MSAntiDrop">
-<img src="https://img.shields.io/github/stars/mahdixser/MSAntiDrop?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/MSAntiDrop">
-<img src="https://img.shields.io/github/forks/mahdixser/MSAntiDrop?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/MSAntiDrop">
-<img src="https://img.shields.io/github/last-commit/mahdixser/MSAntiDrop?style=flat-square&label=Updated" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=MSAntiDrop&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/MSAntiDrop)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/MSAntiDrop?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/MSAntiDrop?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/MSAntiDrop?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/MSAntiDrop?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔨 SXBans
+### 🚀 More Minecraft Plugins
 
-A punishment management system for Minecraft servers that makes moderation easier and more organized.
+Explore all my Minecraft plugin repositories.
 
-**Tech:** Java
-
-<a href="https://github.com/mahdixser/SXBans">
-<img src="https://img.shields.io/github/stars/mahdixser/SXBans?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/SXBans">
-<img src="https://img.shields.io/github/forks/mahdixser/SXBans?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/SXBans">
-<img src="https://img.shields.io/github/last-commit/mahdixser/SXBans?style=flat-square&label=Updated" />
+<a href="https://github.com/mahdixser?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-MINECRAFT%20PROJECTS-2563EB?style=for-the-badge&logo=github" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/SXBans)
+</td>
+</tr>
+</table>
+
+---
+
+# ⚙️ TOOLS & SOFTWARE PROJECTS
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SOFTWARE-TOOLS%20%26%20RESEARCH-06b6d4?style=for-the-badge&logo=codefactor" />
+</p>
+
+<p align="center">
+  Independent software, libraries, hardware projects, and research tools.
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 SX-ARDU-CYBER
+
+<a href="https://github.com/mahdixser/SX-ARDU-CYBER">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-ARDU-CYBER&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SX-ARDU-CYBER?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SX-ARDU-CYBER?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-ARDU-CYBER?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-ARDU-CYBER?style=flat-square&color=2563eb&label=Updated" />
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### 🪟 SX Glassmorphism
+
+<a href="https://github.com/mahdixser/sx-glassmorphism">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=sx-glassmorphism&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/sx-glassmorphism?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/sx-glassmorphism?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/sx-glassmorphism?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/sx-glassmorphism?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 </tr>
@@ -147,42 +218,32 @@ A punishment management system for Minecraft servers that makes moderation easie
 
 ### 🌐 SX-DDoS-Panel
 
-A Rust-based networking and security research project.
-
-**Tech:** Rust
-
 <a href="https://github.com/mahdixser/SX-DDoS-Panel">
-<img src="https://img.shields.io/github/stars/mahdixser/SX-DDoS-Panel?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/SX-DDoS-Panel">
-<img src="https://img.shields.io/github/forks/mahdixser/SX-DDoS-Panel?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/SX-DDoS-Panel">
-<img src="https://img.shields.io/github/last-commit/mahdixser/SX-DDoS-Panel?style=flat-square&label=Updated" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-DDoS-Panel&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/SX-DDoS-Panel)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SX-DDoS-Panel?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SX-DDoS-Panel?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-DDoS-Panel?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-DDoS-Panel?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ SX-SMS-B0MB3R
-
-A Rust-based asynchronous API and networking project.
-
-**Tech:** Rust
+### ⚙️ SX SMS B0MB3R
 
 <a href="https://github.com/mahdixser/SX-SMS-B0MB3R">
-<img src="https://img.shields.io/github/stars/mahdixser/SX-SMS-B0MB3R?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/SX-SMS-B0MB3R">
-<img src="https://img.shields.io/github/forks/mahdixser/SX-SMS-B0MB3R?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/SX-SMS-B0MB3R">
-<img src="https://img.shields.io/github/last-commit/mahdixser/SX-SMS-B0MB3R?style=flat-square&label=Updated" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-SMS-B0MB3R&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/SX-SMS-B0MB3R)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 </tr>
@@ -192,31 +253,26 @@ A Rust-based asynchronous API and networking project.
 
 ### 🧪 SX-C2
 
-A Mirai-based C2 security research project by SX Team.
-
-**Tech:** Go, C, Rust
-
 <a href="https://github.com/mahdixser/SX-C2">
-<img src="https://img.shields.io/github/stars/mahdixser/SX-C2?style=flat-square&logo=github&label=Stars" />
-</a>
-<a href="https://github.com/mahdixser/SX-C2">
-<img src="https://img.shields.io/github/forks/mahdixser/SX-C2?style=flat-square&logo=github&label=Forks" />
-</a>
-<a href="https://github.com/mahdixser/SX-C2">
-<img src="https://img.shields.io/github/last-commit/mahdixser/SX-C2?style=flat-square&label=Updated" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahdixser&repo=SX-C2&theme=tokyonight&hide_border=true&bg_color=020617" width="100%" />
 </a>
 
-[View Repository →](https://github.com/mahdixser/SX-C2)
+<p>
+  <img src="https://img.shields.io/github/stars/mahdixser/SX-C2?style=flat-square&color=38bdf8&label=Stars" />
+  <img src="https://img.shields.io/github/forks/mahdixser/SX-C2?style=flat-square&color=38bdf8&label=Forks" />
+  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-C2?style=flat-square&color=06b6d4&label=Languages" />
+  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-C2?style=flat-square&color=2563eb&label=Updated" />
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌟 More Projects
+### 🚀 More Tools & Projects
 
-Explore all my repositories and discover more projects, experiments and tools.
+Discover all my software projects, tools, libraries, and experiments.
 
 <a href="https://github.com/mahdixser?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-2563EB?style=for-the-badge&logo=github" />
 </a>
 
 </td>
@@ -225,30 +281,70 @@ Explore all my repositories and discover more projects, experiments and tools.
 
 ---
 
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mahdixser&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/mahdixser">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://discord.gg/7xFkMg6apF">
-    <img src="https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord" />
-  </a>
+  <b>⚡ BUILT WITH PASSION · POWERED BY SX TEAM</b>
 </p>
 
 <p align="center">
   <i>Building. Learning. Improving. Repeating.</i>
 </p>
 
+
+
+
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=120&section=footer" width="100%" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=mahdixser&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" />
+</p>
+
+
+
+---
+
+## ◈ SX TEAM
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SX-TEAM-020617?style=for-the-badge&labelColor=1d4ed8" />
+</p>
+
+**SX TEAM** is the identity behind my projects and development experiments.
+
+Creating tools, exploring technologies, and building software across different fields.
+
+<p align="center">
+  <a href="https://discord.gg/7xFkMg6apF">
+    <img src="https://img.shields.io/badge/JOIN_OUR_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## ◈ CONNECT WITH ME
+
+<p align="center">
+  <a href="https://github.com/mahdixser">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://discord.gg/7xFkMg6apF">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building the future, one project at a time.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:020617&height=130&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <b>⚡ XSERGOD · FOUNDER OF SX TEAM</b>
+  <br/>
+  <sub>© SX TEAM — All Rights Reserved.</sub>
 </p>
