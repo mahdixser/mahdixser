@@ -78,13 +78,7 @@ My interests span software engineering, cybersecurity research, networking, embe
 
 
 
-
 # ◈ PROJECT SHOWCASE
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DYNAMIC-GITHUB%20DATA-06b6d4?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/AUTO-UPDATED-2563eb?style=for-the-badge" />
-</p>
 
 ---
 
@@ -94,68 +88,36 @@ My interests span software engineering, cybersecurity research, networking, embe
   <img src="https://img.shields.io/badge/MINECRAFT-PLUGIN%20DEVELOPMENT-22c55e?style=for-the-badge&logo=minecraft&logoColor=white" />
 </p>
 
-<p align="center">
-  Minecraft plugins and server-side development projects.
-</p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### ⚡ SXCMC
 
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SXCMC?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SXCMC?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SXCMC?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SXCMC?style=flat-square&color=2563eb&label=Updated" />
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SXCMC/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SXCMC.svg" width="100%" />
+  </a>
 </p>
 
-</td>
-<td width="50%" valign="top">
+---
+
 
 ### 🔨 SXBans
 
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SXBans?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SXBans?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SXBans?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SXBans?style=flat-square&color=2563eb&label=Updated" />
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SXBans/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SXBans.svg" width="100%" />
+  </a>
 </p>
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🛡️ MS AntiDrop
 
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/MSAntiDrop?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/MSAntiDrop?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/MSAntiDrop?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/MSAntiDrop?style=flat-square&color=2563eb&label=Updated" />
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/MSAntiDrop/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/MSAntiDrop.svg" width="100%" />
+  </a>
 </p>
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 More Minecraft Plugins
-
-Explore all my Minecraft plugin repositories.
-
-<a href="https://github.com/mahdixser?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-MINECRAFT%20PROJECTS-2563EB?style=for-the-badge&logo=github" />
-</a>
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -165,110 +127,55 @@ Explore all my Minecraft plugin repositories.
   <img src="https://img.shields.io/badge/SOFTWARE-TOOLS%20%26%20RESEARCH-06b6d4?style=for-the-badge&logo=codefactor" />
 </p>
 
-<p align="center">
-  Independent software, libraries, hardware projects, and research tools.
-</p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🔐 SX-ARDU-CYBER
 
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SX-ARDU-CYBER?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SX-ARDU-CYBER?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-ARDU-CYBER?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-ARDU-CYBER?style=flat-square&color=2563eb&label=Updated" />
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SX-ARDU-CYBER/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SX-ARDU-CYBER.svg" width="100%" />
+  </a>
 </p>
-
-</td>
-<td width="50%" valign="top">
-
-### 🪟 SX Glassmorphism
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/sx-glassmorphism?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/sx-glassmorphism?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/sx-glassmorphism?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/sx-glassmorphism?style=flat-square&color=2563eb&label=Updated" />
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 SX-DDoS-Panel
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SX-DDoS-Panel?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SX-DDoS-Panel?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-DDoS-Panel?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-DDoS-Panel?style=flat-square&color=2563eb&label=Updated" />
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ SX SMS B0MB3R
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-SMS-B0MB3R?style=flat-square&color=2563eb&label=Updated" />
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🧪 SX-C2
-
-
-<p>
-  <img src="https://img.shields.io/github/stars/mahdixser/SX-C2?style=flat-square&color=38bdf8&label=Stars" />
-  <img src="https://img.shields.io/github/forks/mahdixser/SX-C2?style=flat-square&color=38bdf8&label=Forks" />
-  <img src="https://img.shields.io/github/languages/count/mahdixser/SX-C2?style=flat-square&color=06b6d4&label=Languages" />
-  <img src="https://img.shields.io/github/last-commit/mahdixser/SX-C2?style=flat-square&color=2563eb&label=Updated" />
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 More Tools & Projects
-
-Discover all my software projects, tools, libraries, and experiments.
-
-<a href="https://github.com/mahdixser?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-2563EB?style=for-the-badge&logo=github" />
-</a>
-
-</td>
-</tr>
-</table>
 
 ---
 
-<p align="center">
-  <b>⚡ BUILT WITH PASSION · POWERED BY SX TEAM</b>
-</p>
+### 🪟 SX Glassmorphism
 
 <p align="center">
-  <i>Building. Learning. Improving. Repeating.</i>
+  <a href="https://githubcard.com/mahdixser/sx-glassmorphism/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/sx-glassmorphism.svg" width="100%" />
+  </a>
 </p>
 
+---
 
+### 🌐 SX-DDoS-Panel
 
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SX-DDoS-Panel/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SX-DDoS-Panel.svg" width="100%" />
+  </a>
+</p>
+
+---
+
+### ⚙️ SX SMS B0MB3R
+
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SX-SMS-B0MB3R/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SX-SMS-B0MB3R.svg" width="100%" />
+  </a>
+</p>
+
+---
+
+### 🧪 SX-C2
+
+<p align="center">
+  <a href="https://githubcard.com/mahdixser/SX-C2/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/mahdixser/SX-C2.svg" width="100%" />
+  </a>
+</p>
 
 
 ---
